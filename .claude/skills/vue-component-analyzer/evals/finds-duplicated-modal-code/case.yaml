@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: finds-duplicated-modal-code
+expected_outcome: |
+  A prioritized reuse report that finds the copy-pasted modal markup/CSS across the *DetailModal components, the drifted formatDate helpers, and recommends where shared code should live, citing files and lines. No project files are modified.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: dashboard-performance-review
+expected_outcome: |
+  A focused performance analysis of Dashboard.vue that finds per-render template function calls inside v-for, the size/structure of the component, and the filter watcher flow, with honest sizing of the impact and no invented speedup numbers.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: full-frontend-audit
+expected_outcome: |
+  A prioritized audit of the whole frontend covering index keys, non-lazy routes, mixed API styles, duplicated modal CSS and drifted helpers, ranked by impact, honest about the app being small, with an ordered work list.
